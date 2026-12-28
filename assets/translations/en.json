@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "portfolio": "Portfolio",
+    "swap": "Swap",
+    "simulator": "Simulator"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "total": "Total balance",
+    "today": "last 24 hours",
+    "cash": "Cash",
+    "assets": "Assets",
+    "profit": "Profit / loss",
+    "market": "Market",
+    "activity": "Recent activity",
+    "privacy": "Hide or show balance",
+    "split": "Portfolio split"
+  },
+  "coin": {
+    "buy": "Buy",
+    "holding": "You own",
+    "day": "24H",
+    "week": "7D",
+    "month": "30D",
+    "year": "1Y",
+    "sell": "Sell",
+    "alert": "Price alert",
+    "alertHint": "Drag the line to your price",
+    "alertDistance": "From the current price",
+    "alertSet": "Set alert",
+    "alertCancel": "Cancel",
+    "alertRemove": "Remove",
+    "alertReached": "{} reached your price",
+    "book": "Buy and sell orders"
+  },
+  "trade": {
+    "available": "Available: {}",
+    "fee": "Fee (0.5%)",
+    "receive": "You receive",
+    "hold": "Hold to confirm",
+    "done": "Done",
+    "from": "You pay",
+    "rate": "Rate",
+    "max": "Max",
+    "stepLocked": "Rate confirmed",
+    "stepExchange": "Exchanging",
+    "stepCredit": "Adding to your balance",
+    "order": "Order {}",
+    "value": "Value"
+  },
+  "simulator": {
+    "title": "What would it be worth?",
+    "months": "{} months ago",
+    "now": "Worth today",
+    "note": "Past results do not guarantee future returns.",
+    "once": "One time",
+    "monthly": "Monthly",
+    "invested": "Invested",
+    "drawdown": "Largest price drop",
+    "replay": "Replay history"
+  },
+  "errors": {
+    "unknown": "Something went wrong",
+    "unknownCoin": "Coin not found",
+    "amount": "Enter a valid amount",
+    "cash": "Not enough cash",
+    "balance": "Not enough balance",
+    "network": "Check your internet connection",
+    "offline": "No internet, prices are not updating"
+  },
+  "earn": {
+    "title": "Earn",
+    "yearly": "~{}% a year",
+    "reward": "Reward so far",
+    "amount": "Amount held",
+    "expected": "Expected in a year",
+    "note": "Take the coins out before selling or swapping them.",
+    "start": "Hold to start",
+    "stop": "Hold to take out"
+  },
+  "market": {
+    "buyers": "Buy {}%",
+    "sellers": "Sell {}%",
+    "mood": "Market mood",
+    "moodNote": "{} coins, last 24 hours",
+    "fear": "Fear",
+    "neutral": "Neutral",
+    "greed": "Greed"
+  }
+}

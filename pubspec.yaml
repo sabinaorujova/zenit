@@ -1,0 +1,37 @@
+name: zenit
+description: Crypto investing app with live market data.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.2
+  get_it: ^9.3.0
+  equatable: ^3.0.0
+  flutter_screenutil: ^5.9.3
+  easy_localization: ^3.0.8
+  google_fonts: ^9.0.0
+  intl: ^0.20.3
+  dio: ^5.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.1
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/market/

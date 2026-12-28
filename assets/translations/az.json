@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "portfolio": "Portfel",
+    "swap": "Çevir",
+    "simulator": "Simulyator"
+  },
+  "portfolio": {
+    "title": "Portfel",
+    "total": "Ümumi balans",
+    "today": "son 24 saat",
+    "cash": "Nağd",
+    "assets": "Aktivlər",
+    "profit": "Mənfəət / zərər",
+    "market": "Bazar",
+    "activity": "Son əməliyyatlar",
+    "privacy": "Balansı gizlət və ya göstər",
+    "split": "Portfelin bölgüsü"
+  },
+  "coin": {
+    "buy": "Al",
+    "holding": "Səndə var",
+    "day": "24 saat",
+    "week": "7 gün",
+    "month": "30 gün",
+    "year": "1 il",
+    "sell": "Sat",
+    "alert": "Qiymət bildirişi",
+    "alertHint": "Xətti istədiyin qiymətə çək",
+    "alertDistance": "İndiki qiymətdən",
+    "alertSet": "Bildiriş qur",
+    "alertCancel": "Ləğv et",
+    "alertRemove": "Sil",
+    "alertReached": "{} hədəf qiymətə çatdı",
+    "book": "Alış və satış sifarişləri"
+  },
+  "trade": {
+    "available": "Mövcud: {}",
+    "fee": "Komissiya (0.5%)",
+    "receive": "Alacaqsan",
+    "hold": "Təsdiq üçün basılı saxla",
+    "done": "Tamamlandı",
+    "from": "Verirsən",
+    "rate": "Kurs",
+    "max": "Hamısı",
+    "stepLocked": "Kurs təsdiqləndi",
+    "stepExchange": "Mübadilə edilir",
+    "stepCredit": "Balansa yazılır",
+    "order": "Sifariş {}",
+    "value": "Dəyəri"
+  },
+  "simulator": {
+    "title": "İndi nə qədər olardı?",
+    "months": "{} ay əvvəl",
+    "now": "Bu gün dəyəri",
+    "note": "Keçmiş nəticə gələcək gəliri təmin etmir.",
+    "once": "Birdəfəlik",
+    "monthly": "Hər ay",
+    "invested": "Qoyduğun",
+    "drawdown": "Qiymətin ən böyük enişi",
+    "replay": "Tarixçəni oynat"
+  },
+  "errors": {
+    "unknown": "Xəta baş verdi",
+    "unknownCoin": "Koin tapılmadı",
+    "amount": "Məbləği düzgün daxil et",
+    "cash": "Nağd balans çatmır",
+    "balance": "Koin balansı çatmır",
+    "network": "İnternet bağlantısını yoxla",
+    "offline": "İnternet yoxdur, qiymətlər yenilənmir"
+  },
+  "earn": {
+    "title": "Qazanc",
+    "yearly": "İllik ~{}%",
+    "reward": "Yığılan qazanc",
+    "amount": "Saxlanan məbləğ",
+    "expected": "Bir ildə təxminən",
+    "note": "Saxladığın koini satmaq və çevirmək üçün əvvəlcə çıxar.",
+    "start": "Başlamaq üçün basılı saxla",
+    "stop": "Çıxarmaq üçün basılı saxla"
+  },
+  "market": {
+    "buyers": "Alış {}%",
+    "sellers": "Satış {}%",
+    "mood": "Bazarın əhvalı",
+    "moodNote": "{} koin, son 24 saat",
+    "fear": "Qorxu",
+    "neutral": "Neytral",
+    "greed": "Tamah"
+  }
+}
