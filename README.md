@@ -6,7 +6,7 @@ Crypto investing app built with Flutter. Prices, charts and order books come liv
   <a href="docs/zenit.mp4"><img src="docs/preview.webp" width="360" alt="Zenit in action"></a>
 </p>
 
-<p align="center"><a href="docs/zenit.mp4">Watch the full quality video</a></p>
+<p align="center"><a href="docs/zenit.mp4">Watch the video</a></p>
 
 ## Screenshots
 
